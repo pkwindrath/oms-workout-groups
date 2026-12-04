@@ -1,0 +1,749 @@
+{
+ "updated": "2026-12-04T00:09:35Z",
+ "source": "https://www.usms.org/clubs?q=&c=&pt=&l=&r=250&placeText=&zipcode=&lat=45.496&long=-122.7998",
+ "count": 28,
+ "clubs": [
+  {
+   "name": "Aquaducks Masters",
+   "code": "AQDK",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/aquaducks-masters",
+   "locations": [
+    {
+     "pool": "Downtown Athletic Club",
+     "address": "999 Willamette Street",
+     "city": "Eugene",
+     "state": "OR",
+     "zip": "97401"
+    }
+   ],
+   "practice": "Coach-led practices are offered Monday and Wednesday from 12-1 pm and Tuesday and Thursday from 5:45-6:45 am. Workouts are available on whiteboards at the club for Friday practices.\nThe DAC is a facility that requires a membership, however, day passes are available for $25 per visit.\nPractice Schedule all at the DAC (999 Willamette Street)\nMonday 12-1 pm\nTuesday 5:45-6:45 am\nWednesday 12-1 pm\nThursday 5:45-6:45 am",
+   "contact": {
+    "name": "Leah Gaskins",
+    "phones": [],
+    "emails": [
+     "lgaskins@downtownac.com"
+    ]
+   },
+   "website": "",
+   "region": "Willamette Valley"
+  },
+  {
+   "name": "Astoria Aquatics Center Swim Group",
+   "code": "AACSG",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/astoria-aquatics-center-swim-group",
+   "locations": [
+    {
+     "pool": "Astoria Aquatics Center",
+     "address": "1997 Marine Drive",
+     "city": "Astoria",
+     "state": "OR",
+     "zip": "97103"
+    }
+   ],
+   "practice": "\"Pop-up\" workouts from time to time during the week and most Saturdays.",
+   "contact": {
+    "name": "Ryan Blum",
+    "phones": [],
+    "emails": [
+     "rhblum@gmail.com"
+    ]
+   },
+   "website": "",
+   "region": "Oregon Coast"
+  },
+  {
+   "name": "Blue Dragons Swim Team",
+   "code": "BDST",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/blue-dragons-swim-team",
+   "locations": [
+    {
+     "pool": "Salem Tennis and Swim Club",
+     "address": "4318 Lone Oak Road Southeast",
+     "city": "Salem",
+     "state": "OR",
+     "zip": "97302"
+    },
+    {
+     "pool": "Dallas Aquatic Center",
+     "address": "1005 Southeast Lacreole Drive",
+     "city": "Dallas",
+     "state": "OR",
+     "zip": "97338"
+    }
+   ],
+   "practice": "Practices will run out of both Salem Tennis and Swim Club and the Dallas Aquatic Center. Regular practice times are Monday/Wednesday/Friday from 5:30am-7:00am. Majority of practices will have at least one coach on deck providing workout instructions. Written workout will be provided in the absence of a coach, or by request from currently registered members of the team.",
+   "contact": {
+    "name": "Christopher Purdy",
+    "phones": [],
+    "emails": [
+     "purdyswimming@gmail.com"
+    ]
+   },
+   "website": "https://www.gomotionapp.com/team/orbdst/page/home",
+   "region": "Willamette Valley"
+  },
+  {
+   "name": "Central Oregon Masters Aquatics",
+   "code": "COMA",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/central-oregon-masters-aquatics-1084",
+   "locations": [
+    {
+     "pool": "Juniper Swim and Fitness Center",
+     "address": "800 Northeast 6th Street",
+     "city": "Bend",
+     "state": "OR",
+     "zip": "97701"
+    }
+   ],
+   "practice": "Juniper Swim & Fitness Center (Bend):\nMTWThF: 5:35-6:50am\nTTh: 9:15-10:30am during school year\nMWF: 11:45am-1:00pm\nTTh: 11:45am-1:00pm during summer\nSat/Sun: 9:00-10:30 am",
+   "contact": {
+    "name": "Bob Bruce",
+    "phones": [],
+    "emails": [
+     "coachbobbruce@gmail.com"
+    ]
+   },
+   "website": "http://www.comaswim.org",
+   "region": "Gorge / Central / Eastern"
+  },
+  {
+   "name": "Clark County YMCA Masters",
+   "code": "CCYM",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/clark-county-ymca-masters",
+   "locations": [
+    {
+     "pool": "Clark County YMCA",
+     "address": "11324 Northeast 51st Circle",
+     "city": "Vancouver",
+     "state": "WA",
+     "zip": "98682"
+    }
+   ],
+   "practice": "Monday/Wednesday/Friday 12-1pm\nTuesday/Wednesday/Thursday 7:45-8:45pm\nSaturday 8-9am",
+   "contact": {
+    "name": "Colette Crabbe",
+    "phones": [],
+    "emails": [
+     "colettecrabbe@hotmail.com"
+    ]
+   },
+   "website": "https://www.ymcacw.org/programs/aquatics/swim-teams",
+   "region": "Vancouver, WA Area"
+  },
+  {
+   "name": "Columbia Gorge Masters",
+   "code": "CGM",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/columbia-gorge-masters-1086",
+   "locations": [
+    {
+     "pool": "Hood River Aquatic Center",
+     "address": "1601 May Street",
+     "city": "Hood River",
+     "state": "OR",
+     "zip": "97031"
+    }
+   ],
+   "practice": "Monday - Friday 6:00 - 7:30 AM",
+   "contact": {
+    "name": "Sandi Rousseau",
+    "phones": [],
+    "emails": [
+     "swim@gorge.net"
+    ]
+   },
+   "website": "https://www.teamunify.com/Home.jsp?team=oshrvst",
+   "region": "Gorge / Central / Eastern"
+  },
+  {
+   "name": "Corvallis Aquatic Team",
+   "code": "CATOR",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/corvallis-aquatic-team-1087",
+   "locations": [
+    {
+     "pool": "Osborn Aquatic Center",
+     "address": "1940 Northwest Highland",
+     "city": "Corvallis",
+     "state": "OR",
+     "zip": "97330"
+    }
+   ],
+   "practice": "Contact Coach Rick Guenther for current workout options.",
+   "contact": {
+    "name": "Christina Fox",
+    "phones": [],
+    "emails": [
+     "foxkohnert@peak.org"
+    ]
+   },
+   "website": "https://www.gomotionapp.com/team/oscat/page/team-info/masters",
+   "region": "Willamette Valley"
+  },
+  {
+   "name": "Gold's Aquatics Club Camas",
+   "code": "GACC",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/golds-aquatics-club-camas",
+   "locations": [
+    {
+     "pool": "Golds Gym Aquatic Center Camas",
+     "address": "2950 Northwest 38th Avenue",
+     "city": "Camas",
+     "state": "WA",
+     "zip": "98607"
+    }
+   ],
+   "practice": "GACC Masters have 5-6 one-hour long practices per week in the pool and have access to all the amenities of our gym, including our personal training group fitness class. Our practices are dynamic and follow a non-traditional training cycle that allows each individual to gain benefits from training even if they are unable to practice each day, unlike a traditional training cycle.",
+   "contact": {
+    "name": "",
+    "phones": [],
+    "emails": [
+     "mike@goldsgym1965.com"
+    ]
+   },
+   "website": "https://www.gomotionapp.com/team/walwst/page/home",
+   "region": "Vancouver, WA Area"
+  },
+  {
+   "name": "La Grande Masters",
+   "code": "LGM",
+   "usms_url": "https://www.usms.org/clubs/la-grande-masters",
+   "locations": [
+    {
+     "pool": "Veteran's Memorial Pool",
+     "address": "401 Palmer Street",
+     "city": "LaGrande",
+     "state": "OR",
+     "zip": "97850"
+    }
+   ],
+   "practice": "La Grande Masters will practice three days a week - Monday, Wednesday, and Friday - from 5:30-6:30am at the Veteran's Memorial Pool.",
+   "contact": {
+    "name": "Kennedy Alldredge",
+    "phones": [],
+    "emails": [
+     "coachkennedy.lgsc@gmail.com"
+    ]
+   },
+   "website": "",
+   "region": "Gorge / Central / Eastern"
+  },
+  {
+   "name": "Lake Oswego Masters",
+   "code": "LOSCM",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/lake-oswego-masters-1648",
+   "locations": [
+    {
+     "pool": "Lewis & Clark College - Zehntbauer Swimming Pavilion",
+     "address": "615 South Palatine Hill Road",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97219"
+    },
+    {
+     "pool": "Lake Oswego District Pool",
+     "address": "2455 Country Club Road",
+     "city": "Lake Oswego",
+     "state": "OR",
+     "zip": "97034"
+    }
+   ],
+   "practice": "MWF (vary so please email) 5:30-7:00am. This can change due to other pool activities so please contact ahead of time for confirmation if new.",
+   "contact": {
+    "name": "Emily Melina",
+    "phones": [],
+    "emails": [
+     "emily.melina7@gmail.com"
+    ]
+   },
+   "website": "https://www.teamunify.com/Home.jsp?team=orlosc",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Life Time Masters Swim",
+   "code": "LTOR",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/life-time-masters-swim",
+   "locations": [
+    {
+     "pool": "Life Time - Beaverton, OR",
+     "address": "600 Southwest 116th Avenue",
+     "city": "Beaverton",
+     "state": "OR",
+     "zip": "97225"
+    }
+   ],
+   "practice": "Head Masters Swim Coach (Cameron Wynhof) who is L1 USAT Triathlon Certified Coach, WOWSA Level 1 Cert, USMS Level 1 Cert will be conducting practices. Practice schedule will be Mon-Thurs 530am-630 and Mon, Wed, Fri from 12pm-1pm.",
+   "contact": {
+    "name": "Cameron Wynhof",
+    "phones": [
+     "503-502-8443"
+    ],
+    "emails": [
+     "cwynhof@lt.life"
+    ]
+   },
+   "website": "https://www.lifetime.life/kids-family-fun/swim.html",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Lincoln City Masters Swim",
+   "code": "LCMS",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/lincoln-city-masters-swim",
+   "locations": [
+    {
+     "pool": "Lincoln City Community Center",
+     "address": "2150 Northeast Oar Place",
+     "city": "Lincoln City",
+     "state": "OR",
+     "zip": "97367"
+    }
+   ],
+   "practice": "Tuesday/Thursday 7-8AM, subject to change",
+   "contact": {
+    "name": "Michelle Jones",
+    "phones": [],
+    "emails": [
+     "mkjones1230@gmail.com"
+    ]
+   },
+   "website": "",
+   "region": "Oregon Coast"
+  },
+  {
+   "name": "MJCC Stingrays Masters",
+   "code": "STRY",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/mjcc-stingrays-masters",
+   "locations": [
+    {
+     "pool": "Mittleman Jewish Community Center",
+     "address": "6651 Southwest Capitol Highway",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97219"
+    }
+   ],
+   "practice": "T/Th, 12:15-1:15 pm",
+   "contact": {
+    "name": "",
+    "phones": [],
+    "emails": []
+   },
+   "website": "https://www.oregonjcc.org/stingrays",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "North Clackamas Masters Swimming",
+   "code": "NCMS1",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/north-clackamas-masters-swimming-1095",
+   "locations": [
+    {
+     "pool": "North Clackamas Aquatic Park",
+     "address": "7300 Southeast Harmony Road",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97222"
+    }
+   ],
+   "practice": "Location: North Clackamas Aquatic Park\nTime: M-W-F, 5:00am-6:00am",
+   "contact": {
+    "name": "Jeff Kaelon",
+    "phones": [],
+    "emails": [
+     "noclackmastersswim@gmail.com"
+    ]
+   },
+   "website": "https://ncprd.org/aquatic-park",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Oregon City Tankers",
+   "code": "OCT",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/oregon-city-tankers-1684",
+   "locations": [
+    {
+     "pool": "Milwaukie Elk's Club Swimming Pool",
+     "address": "13121 Southeast McLoughlin Boulevard",
+     "city": "Oak Grove",
+     "state": "OR",
+     "zip": "97222"
+    },
+    {
+     "pool": "Oregon City Municipal Swimming Pool",
+     "address": "1211 Jackson Street",
+     "city": "Oregon City",
+     "state": "OR",
+     "zip": "97045"
+    }
+   ],
+   "practice": "Monday Wednesday Friday 5-6 AM Oregon City Swimming Pool\nTuesday and Thursday 5-6 AM Milwaukie Elk's Swimming Pool\nSaturday 6:30-8:00 AM Milwaukie Elk's Swimming Pool",
+   "contact": {
+    "name": "Tom Phipps",
+    "phones": [
+     "971-404-6242"
+    ],
+    "emails": [
+     "tph1677882@aol.com"
+    ]
+   },
+   "website": "",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Oregon Reign Masters",
+   "code": "ORM",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/oregon-reign-masters-1096",
+   "locations": [
+    {
+     "pool": "Mt Hood Aquatic Center - Mt Hood Community College",
+     "address": "26000 Southeast Stark Street",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97030"
+    }
+   ],
+   "practice": "See website for practice details.",
+   "contact": {
+    "name": "Dennis Baker",
+    "phones": [
+     "503-679-4601"
+    ],
+    "emails": [
+     "bakeswim@yahoo.com"
+    ]
+   },
+   "website": "http://oregonreignmasters.org/",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Portland Masters Aquatic Club",
+   "code": "PMAC",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/portland-masters-aquatic-club",
+   "locations": [
+    {
+     "pool": "Matt Dishman Community Center",
+     "address": "77 Northeast Knott Street",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97212"
+    },
+    {
+     "pool": "Parkrose High School",
+     "address": "12003 Northeast Shaver Street",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97220"
+    }
+   ],
+   "practice": "Where:\nMatt Dishman Community Center 77 NE Knott St, Portland, OR 97212\nParkrose High School 12003 NE Shaver St, Portland, OR 97220\nWhen:\nTuesdays, Thursdays 7:30-8:45 PM, Sundays 8:00-9:30 AM at Dishman\nMondays, Wednesday 6:00-7:15 AM at Parkrose\nCheck our website for me most up-to-date schedule! https://www.swimpac.org/page/join-us/masters-program",
+   "contact": {
+    "name": "Chelsea Krisanda",
+    "phones": [],
+    "emails": [
+     "masters@swimpac.org"
+    ]
+   },
+   "website": "https://www.swimpac.org/masters-overview",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Portland Timberfish",
+   "code": "PDX",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/portland-timberfish-2236",
+   "locations": [
+    {
+     "pool": "Mittleman Jewish Community Center",
+     "address": "6651 Southwest Capitol Highway",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97219"
+    }
+   ],
+   "practice": "Please see our website (https://www.portlandtimberfish.org) for the current schedule and what to expect at practice.",
+   "contact": {
+    "name": "",
+    "phones": [],
+    "emails": [
+     "pdxtimberfish@gmail.com"
+    ]
+   },
+   "website": "https://www.portlandtimberfish.org/",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Rogue Valley Masters",
+   "code": "RVM",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/rogue-valley-masters-1098",
+   "locations": [
+    {
+     "pool": "Daniel Meyer Pool",
+     "address": "1075 Homes Avenue",
+     "city": "Ashland",
+     "state": "OR",
+     "zip": "97520"
+    }
+   ],
+   "practice": "We swim at Daniel Meyer Pool (outdoors) in Hunter Park, in Ashland, Monday - Friday 5:45-6:45 AM, Sunday 7:45-8:45 AM. Tuesday and Thursday have extended hours until 8:00 AM. We arrive 15 minutes early to uncover the pool and put the lane lines in. Enter the pool from the gate on the parking lot side; the pool is not open to the general public when we swim. We take turns coaching ourselves from the deck on a rotating basis.",
+   "contact": {
+    "name": "Todd Lantry",
+    "phones": [],
+    "emails": []
+   },
+   "website": "https://www.roguevalleymasters.com",
+   "region": "Southern Oregon"
+  },
+  {
+   "name": "Salem Kroc Masters",
+   "code": "KAM",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/salem-kroc-masters-1603",
+   "locations": [
+    {
+     "pool": "Salem Kroc Community Center",
+     "address": "1865 Bill Frey Drive",
+     "city": "Salem",
+     "state": "OR",
+     "zip": "97301"
+    }
+   ],
+   "practice": "5:30 am--7 am M,W,F",
+   "contact": {
+    "name": "Allison Burr",
+    "phones": [],
+    "emails": []
+   },
+   "website": "",
+   "region": "Willamette Valley"
+  },
+  {
+   "name": "Southern Oregon Masters Aquatics",
+   "code": "SOMA",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/southern-oregon-masters-aquatics-2332",
+   "locations": [
+    {
+     "pool": "Superior Athletic Club",
+     "address": "727 Cardley Avenue",
+     "city": "Medford",
+     "state": "OR",
+     "zip": "97504"
+    }
+   ],
+   "practice": "6:00am to 7:15am Monday through Friday and 8:00am to 9:30am on Sunday",
+   "contact": {
+    "name": "Erika Schumacher",
+    "phones": [
+     "702-277-3217"
+    ],
+    "emails": [
+     "rangerschu213@gmail.com"
+    ]
+   },
+   "website": "http://somaswim.org/",
+   "region": "Southern Oregon"
+  },
+  {
+   "name": "Stafford Hills Club",
+   "code": "SHC",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/stafford-hills-club-2096",
+   "locations": [
+    {
+     "pool": "Stafford Hills Club",
+     "address": "5116 Nyberg Road",
+     "city": "Tualatin",
+     "state": "OR",
+     "zip": "97062"
+    }
+   ],
+   "practice": "Mon/Wed/Fri 5:45-6:45 am Sat 6:45-7:45 am",
+   "contact": {
+    "name": "",
+    "phones": [],
+    "emails": []
+   },
+   "website": "https://staffordhills.com/",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "SwimTrek",
+   "code": "SWMTK",
+   "usms_url": "https://www.usms.org/clubs/swimtrek",
+   "locations": [
+    {
+     "pool": "Private Residence",
+     "address": "3148 Southeast Everglade Street",
+     "city": "Corvallis",
+     "state": "OR",
+     "zip": "97333"
+    }
+   ],
+   "practice": "TBD open water venues",
+   "contact": {
+    "name": "Marlys Cappaert",
+    "phones": [],
+    "emails": [
+     "cappaert@icloud.com"
+    ]
+   },
+   "website": "",
+   "region": "Willamette Valley"
+  },
+  {
+   "name": "Team Eugene Masters",
+   "code": "TEAMM",
+   "usms_url": "https://www.usms.org/clubs/team-eugene-masters",
+   "locations": [
+    {
+     "pool": "Sheldon Pool & Fitness Center",
+     "address": "2443 Willakenzie Road",
+     "city": "Eugene",
+     "state": "OR",
+     "zip": "97401"
+    },
+    {
+     "pool": "Echo Hollow Pool",
+     "address": "1655 Echo Hollow Road",
+     "city": "Eugene",
+     "state": "OR",
+     "zip": "97402"
+    },
+    {
+     "pool": "Willamalane Park Swim Center",
+     "address": "1276 G Street",
+     "city": "Springfield",
+     "state": "OR",
+     "zip": "97477"
+    },
+    {
+     "pool": "University Of Oregon Rec Center",
+     "address": "1320 East 15th Avenue",
+     "city": "Eugene",
+     "state": "OR",
+     "zip": "97403"
+    },
+    {
+     "pool": "Eugene YMCA",
+     "address": "2055 Patterson Street",
+     "city": "Eugene",
+     "state": "OR",
+     "zip": "97405"
+    },
+    {
+     "pool": "Amazon Pool",
+     "address": "2600 Hilyard Street",
+     "city": "Eugene",
+     "state": "OR",
+     "zip": "97405"
+    }
+   ],
+   "practice": "Link to our schedule which is updated regularly and includes any special dates and pool closures.\nhttps://www.teameugene.org/page/groups/masters-schedule\nCurrent Practice Locations:\nSheldon Pool\nAmazon Pool\nWillamalane Pool\nUniversity of Oregon Rec Center\nEcho Hollow Pool\nEugene YMCA",
+   "contact": {
+    "name": "",
+    "phones": [],
+    "emails": [
+     "join@teameugene.org"
+    ]
+   },
+   "website": "https://www.teamunify.com/team/orteam/page/home",
+   "region": "Willamette Valley"
+  },
+  {
+   "name": "The Dalles Celilo Masters",
+   "code": "TDCM",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/the-dalles-celilo-masters",
+   "locations": [
+    {
+     "pool": "North Wasco County Aquatic Center",
+     "address": "602 West 2nd Street",
+     "city": "The Dalles",
+     "state": "OR",
+     "zip": "97058"
+    }
+   ],
+   "practice": "June-August 0630-0830 North Wasco Co Parks and Rec; winter hours at The Dalles Athletic Club TBD",
+   "contact": {
+    "name": "Ann Goodman",
+    "phones": [
+     "541-993-4260"
+    ],
+    "emails": [
+     "edannthedalles@gmail.com"
+    ]
+   },
+   "website": "https://www.teamunify.com/team/ortdst",
+   "region": "Gorge / Central / Eastern"
+  },
+  {
+   "name": "Tualatin Hills Barracudas",
+   "code": "THB",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/tualatin-hills-barracudas-1104",
+   "locations": [
+    {
+     "pool": "Tualatin Hills Aquatic Center",
+     "address": "15707 Southwest Walker Road",
+     "city": "Beaverton",
+     "state": "OR",
+     "zip": "97006"
+    }
+   ],
+   "practice": "M-F: 5:00-6:15am; 12-1:15pm\nSat: 6:00-7:00am",
+   "contact": {
+    "name": "",
+    "phones": [],
+    "emails": [
+     "membership@barracudas.org"
+    ]
+   },
+   "website": "http://barracudas.org/",
+   "region": "Portland Metro"
+  },
+  {
+   "name": "Umpquatics",
+   "code": "UMPQ",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/umpquatics",
+   "locations": [
+    {
+     "pool": "YMCA of Douglas County",
+     "address": "1151 Northwest Stewart Parkway",
+     "city": "Roseburg",
+     "state": "OR",
+     "zip": "97471"
+    }
+   ],
+   "practice": "We expect to practice 3-4 days a week from 6:00-7:30 am on Tues, Thursday, 6:30-7:30 P.M. on Monday night, and a morning practice every other Saturday or thereabouts, at the YMCA of Douglas County, OR pool. It is an indoor, six lane, 25 yard competition pool, 3 1/2 ft at one end, 7 feet at the other, with blocks.",
+   "contact": {
+    "name": "Adam Robson",
+    "phones": [],
+    "emails": [
+     "awrobson75@gmail.com"
+    ]
+   },
+   "website": "",
+   "region": "Southern Oregon"
+  },
+  {
+   "name": "WaterStrong",
+   "code": "WSTRG",
+   "usms_url": "https://www.usms.org/clubs/oregon-masters-486/wo-group-folder/waterstrong",
+   "locations": [
+    {
+     "pool": "Southwest Community Center",
+     "address": "6820 Southwest 45th Avenue",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97219"
+    },
+    {
+     "pool": "Broughton Beach",
+     "address": "4141 Northeast Marine Drive",
+     "city": "Portland",
+     "state": "OR",
+     "zip": "97211"
+    }
+   ],
+   "practice": "Pool practices intend to follow the USMS triathlon workouts provided for that week. Open water practices always use the buddy system, a high visibility swim buoy, and responsible swim protocols. Open water practice locations include Broughton Beach (Columbia River), Sellwood Riverfront Park (Willamette River), and Hagg Lake (Washington County). We are in the open water 12 months of the year, usually in skins (no wetsuits).",
+   "contact": {
+    "name": "Dena Marshall",
+    "phones": [],
+    "emails": []
+   },
+   "website": "http://www.waterstrong.org",
+   "region": "Portland Metro"
+  }
+ ]
+}
