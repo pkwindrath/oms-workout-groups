@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OMS Workout Groups</title><style>body{margin:0;padding:8px;background:#fff}</style></head><body>
+<!-- OMS Workout Groups widget (auto-updating). Paste this whole block into an HTML/source-code area.
+     It loads the latest club list from https://raw.githubusercontent.com/pkwindrath/oms-workout-groups/main/data/clubs.json
+     (refreshed weekly by GitHub Actions). If that can't be reached, it shows the copy built into this snippet. -->
+<div id="oms-clubs">
+<style>
+#oms-clubs{--oms-blue:#005EA3;--oms-blue-dk:#00467a;--oms-ink:#212529;--oms-muted:#5c6670;--oms-line:#dde3e9;--oms-bg:#f5f8fb;
+ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--oms-ink);line-height:1.45;max-width:1200px;margin:0 auto;box-sizing:border-box}
+#oms-clubs *,#oms-clubs *::before,#oms-clubs *::after{box-sizing:border-box}
+#oms-clubs .oms-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem;margin-bottom:.75rem}
+#oms-clubs .oms-title{font-size:1.5rem;font-weight:700;margin:0;color:var(--oms-ink)}
+#oms-clubs .oms-count{color:var(--oms-muted);font-size:.9rem}
+#oms-clubs .oms-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.5rem}
+#oms-clubs input[type=search],#oms-clubs select{font:inherit;font-size:.95rem;padding:.5rem .7rem;border:1px solid #c5ced7;border-radius:6px;background:#fff;color:var(--oms-ink);min-height:40px}
+#oms-clubs input[type=search]{flex:1 1 260px;min-width:0}
+#oms-clubs select{flex:0 1 230px}
+#oms-clubs input:focus,#oms-clubs select:focus,#oms-clubs button:focus-visible,#oms-clubs a:focus-visible{outline:2px solid var(--oms-blue);outline-offset:2px}
+#oms-clubs .oms-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin:.25rem 0 1rem}
+#oms-clubs .oms-chip{font:inherit;font-size:.85rem;padding:.3rem .75rem;border-radius:999px;border:1px solid var(--oms-blue);background:#fff;color:var(--oms-blue);cursor:pointer}
+#oms-clubs .oms-chip[aria-pressed=true]{background:var(--oms-blue);color:#fff}
+#oms-clubs .oms-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem}
+#oms-clubs .oms-card{min-width:0;overflow-wrap:anywhere;background:#fff;border:1px solid var(--oms-line);border-top:4px solid var(--oms-blue);border-radius:8px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.6rem}
+#oms-clubs .oms-card h3{font-size:1.1rem;margin:0;color:var(--oms-ink);font-weight:700}
+#oms-clubs .oms-code{font-weight:500;color:var(--oms-muted);font-size:.85rem;margin-left:.3rem}
+#oms-clubs .oms-region{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--oms-blue-dk);background:#e6f0f8;border-radius:4px;padding:.1rem .45rem;margin-top:.25rem}
+#oms-clubs .oms-label{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--oms-muted);margin:0 0 .15rem}
+#oms-clubs .oms-loc{margin:0 0 .3rem;font-size:.92rem}
+#oms-clubs .oms-loc strong{font-weight:600}
+#oms-clubs .oms-loc a{color:var(--oms-muted);text-decoration:none}
+#oms-clubs .oms-loc a:hover{text-decoration:underline}
+#oms-clubs .oms-prac{white-space:pre-line;background:var(--oms-bg);border-radius:6px;padding:.5rem .65rem;font-size:.92rem;margin:0}
+#oms-clubs .oms-contact{font-size:.92rem;margin:0;overflow-wrap:anywhere}
+#oms-clubs .oms-contact a{color:var(--oms-blue)}
+#oms-clubs .oms-none{color:var(--oms-muted);font-style:italic}
+#oms-clubs .oms-links{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.25rem}
+#oms-clubs .oms-btn{display:inline-block;font-size:.85rem;font-weight:600;padding:.4rem .8rem;border-radius:6px;text-decoration:none;border:1px solid var(--oms-blue)}
+#oms-clubs .oms-btn.primary{background:var(--oms-blue);color:#fff}
+#oms-clubs .oms-btn.primary:hover{background:var(--oms-blue-dk)}
+#oms-clubs .oms-btn.ghost{background:#fff;color:var(--oms-blue)}
+#oms-clubs .oms-empty{text-align:center;color:var(--oms-muted);padding:2rem 1rem;border:1px dashed var(--oms-line);border-radius:8px}
+#oms-clubs .oms-foot{font-size:.8rem;color:var(--oms-muted);margin-top:1rem}
+#oms-clubs .oms-foot a{color:var(--oms-blue)}
+@media (max-width:480px){#oms-clubs .oms-grid{grid-template-columns:1fr}#oms-clubs select{flex:1 1 100%}}
+#oms-clubs .oms-status{font-size:.85rem;color:var(--oms-muted);margin:.25rem 0}
+</style>
+<div class="oms-head">
+ <h2 class="oms-title">Find a Workout Group</h2>
+ <span class="oms-count" aria-live="polite"></span>
+</div>
+<div class="oms-controls">
+ <input type="search" class="oms-q" placeholder="Search by club, city, pool or coach…" aria-label="Search workout groups">
+ <select class="oms-region-sel" aria-label="Filter by region"><option value="">All regions</option></select>
+</div>
+<div class="oms-chips" role="group" aria-label="Filter by practice day"></div>
+<div class="oms-grid"></div>
+<p class="oms-foot">Source: <a href="https://www.usms.org/clubs" target="_blank" rel="noopener">USMS Club Finder</a>. <span class="oms-updated"></span> Practice times change, so please confirm with the club before your first visit.</p>
+<script>
+(function(){
+ var DATA_URL = "data/clubs.json";
+ var FALLBACK = {"clubs":[]};
+ var root=document.getElementById('oms-clubs');
+ var q=root.querySelector('.oms-q'),sel=root.querySelector('.oms-region-sel'),grid=root.querySelector('.oms-grid'),count=root.querySelector('.oms-count'),chips=root.querySelector('.oms-chips'),upd=root.querySelector('.oms-updated');
+ var REGIONS=["Portland Metro","Vancouver, WA Area","Willamette Valley","Oregon Coast","Gorge / Central / Eastern","Southern Oregon"];
+ REGIONS.forEach(function(r){var o=document.createElement('option');o.value=r;o.textContent=r;sel.appendChild(o)});
+ var DAYS=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],day="",CLUBS=[];
+ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function safeUrl(u){return /^(https?:|mailto:|tel:)/i.test(u||'')?u:'#'}
+ // Which days a club lists ("M-F", "Mon–Thu", "Mon/Wed/Fri", "MWF", "TTh", "weekday"...)
+ function daysOf(t){
+  var s=' '+String(t||'').replace(/[–—]/g,'-')+' ',set={},i,m;
+  var full={mon:0,monday:0,mondays:0,tue:1,tues:1,tuesday:1,tuesdays:1,wed:2,wednesday:2,wednesdays:2,thu:3,thur:3,thurs:3,thursday:3,thursdays:3,fri:4,friday:4,fridays:4,sat:5,saturday:5,saturdays:5,sun:6,sunday:6,sundays:6};
+  var D='(mon|monday|tue|tues|tuesday|wed|wednesday|thu|thur|thurs|thursday|fri|friday|sat|saturday|sun|sunday)';
+  var rng=new RegExp('\\b(m|'+D.slice(1,-1)+')\\s*(?:-|thru|through|to)\\s*(f|'+D.slice(1,-1)+')\\b','gi');
+  while((m=rng.exec(s))){var a=m[1].toLowerCase()==='m'?0:full[m[1].toLowerCase()],b=m[2].toLowerCase()==='f'?4:full[m[2].toLowerCase()];if(a<=b)for(i=a;i<=b;i++)set[i]=1}
+  var w=/\b(mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun|mondays?|tuesdays?|wednesdays?|thursdays?|fridays?|saturdays?|sundays?)\b/gi;
+  while((m=w.exec(s))){set[full[m[1].toLowerCase()]]=1}
+  if(/\bM-W-F\b|\bMWF\b/i.test(s)){set[0]=set[2]=set[4]=1}
+  if(/\bMTWThF\b/.test(s)){for(i=0;i<5;i++)set[i]=1}
+  if(/\bTTh\b|\bT\/Th\b/.test(s)){set[1]=set[3]=1}
+  if(/weekday/i.test(s)){for(i=0;i<5;i++)set[i]=1}
+  return set;
+ }
+ var chipEls=[];
+ [""].concat(DAYS).forEach(function(d){
+  var b=document.createElement('button');b.type='button';b.className='oms-chip';b.textContent=d||'Any day';b.setAttribute('aria-pressed',d===day?'true':'false');
+  b.addEventListener('click',function(){day=d;chipEls.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render()});
+  chips.appendChild(b);chipEls.push(b);
+ });
+ function addr(l){return l.address+', '+l.city+', '+l.state+' '+l.zip}
+ function card(c){
+  var locs=(c.locations||[]).map(function(l){return '<p class="oms-loc"><strong>'+esc(l.pool)+'</strong><br><a href="https://maps.google.com/?q='+encodeURIComponent(l.pool+', '+addr(l))+'" target="_blank" rel="noopener">'+esc(addr(l))+'</a></p>'}).join('');
+  var k=c.contact||{},ct=[];
+  if(k.name)ct.push(esc(k.name));
+  (k.phones||[]).forEach(function(p){ct.push('<a href="tel:'+esc(p.replace(/[^0-9+]/g,''))+'">'+esc(p)+'</a>')});
+  (k.emails||[]).forEach(function(e){ct.push('<a href="mailto:'+esc(e)+'">'+esc(e)+'</a>')});
+  var links='';
+  if(c.website)links+='<a class="oms-btn primary" href="'+esc(safeUrl(c.website))+'" target="_blank" rel="noopener">Club website</a>';
+  links+='<a class="oms-btn ghost" href="'+esc(safeUrl(c.usms_url))+'" target="_blank" rel="noopener">USMS page</a>';
+  return '<article class="oms-card"><div><h3>'+esc(c.name)+'<span class="oms-code">'+esc(c.code)+'</span></h3><span class="oms-region">'+esc(c.region)+'</span></div>'+
+   '<div><p class="oms-label">Location'+((c.locations||[]).length>1?'s':'')+'</p>'+locs+'</div>'+
+   '<div><p class="oms-label">Practice times</p><p class="oms-prac">'+(c.practice?esc(c.practice):'<span class="oms-none">See the club website or USMS page</span>')+'</p></div>'+
+   '<div><p class="oms-label">Contact</p><p class="oms-contact">'+(ct.length?ct.join('<br>'):'<span class="oms-none">Use the club website or USMS page</span>')+'</p></div>'+
+   '<div class="oms-links">'+links+'</div></article>';
+ }
+ function render(){
+  var term=q.value.trim().toLowerCase(),r=sel.value,di=DAYS.indexOf(day);
+  var list=CLUBS.filter(function(c){return(!r||c.region===r)&&(!term||c._text.indexOf(term)>-1)&&(di<0||c._days[di])});
+  grid.innerHTML=list.length?list.map(card).join(''):'<div class="oms-empty">No workout groups match. Try clearing a filter.</div>';
+  count.textContent=list.length+' of '+CLUBS.length+' groups';
+ }
+ function load(d){
+  CLUBS=(d.clubs||[]).slice().sort(function(a,b){return a.name.localeCompare(b.name)});
+  CLUBS.forEach(function(c){
+   c._days=daysOf(c.practice);
+   var k=c.contact||{};
+   c._text=[c.name,c.code,c.region,k.name,c.practice].concat((c.locations||[]).map(function(l){return l.pool+' '+addr(l)})).join(' ').toLowerCase();
+  });
+  var dt=new Date(d.updated);
+  upd.textContent=isNaN(dt)?'':'Updated '+dt.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+'.';
+  render();
+ }
+ q.addEventListener('input',render);sel.addEventListener('change',render);
+ load(FALLBACK);
+ if(window.fetch&&true){
+  fetch(DATA_URL,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(d&&d.clubs&&d.clubs.length)load(d)}).catch(function(){});
+ }
+})();
+</script>
+</div>
+<!-- end OMS Workout Groups widget -->
+
+</body></html>
