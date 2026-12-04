@@ -17,8 +17,8 @@
 #oms-clubs .oms-map .rg:focus-visible path,#oms-clubs .oms-map .rg:focus-visible ellipse{stroke:#111;stroke-width:2}
 #oms-clubs .oms-map.has-sel .rg:not(.on){opacity:.35}
 #oms-clubs .oms-map .rg.on path,#oms-clubs .oms-map .rg.on ellipse{fill-opacity:.95}
-#oms-clubs .oms-map text{font-size:13px;font-weight:700;fill:#13202b;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
-#oms-clubs .oms-map text.n{font-size:11px;font-weight:600}
+#oms-clubs .oms-map text{font-size:17px;font-weight:700;fill:#13202b;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+#oms-clubs .oms-map text.n{font-size:14px;font-weight:600}
 #oms-clubs .oms-map .hint{font-size:.8rem;color:var(--oms-muted);margin:.35rem 0 0;text-align:center}
 #oms-clubs .oms-tiles{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
 #oms-clubs .oms-tile{font:inherit;display:flex;align-items:center;gap:.6rem;width:100%;text-align:left;padding:.65rem .75rem;border-radius:8px;border:2px solid var(--oms-line);background:#fff;color:var(--oms-ink);cursor:pointer;min-height:56px}
@@ -61,7 +61,8 @@
 #oms-clubs .oms-empty{text-align:center;color:var(--oms-muted);padding:2rem 1rem;border:1px dashed var(--oms-line);border-radius:8px}
 #oms-clubs .oms-foot{font-size:.8rem;color:var(--oms-muted);margin-top:1rem}
 #oms-clubs .oms-foot a{color:var(--oms-blue)}
-@media (max-width:760px){#oms-clubs .oms-regions{grid-template-columns:1fr}}
+@media (max-width:900px){#oms-clubs .oms-regions{grid-template-columns:1fr}#oms-clubs .oms-map svg{max-width:620px;margin:0 auto}}
+@media (min-width:500px) and (max-width:900px){#oms-clubs .oms-tiles{grid-template-columns:1fr 1fr 1fr}}
 @media (max-width:480px){#oms-clubs .oms-grid{grid-template-columns:1fr}#oms-clubs .oms-regions{padding:.75rem}}
 </style>
 <div class="oms-head">
@@ -125,9 +126,9 @@
  var labels={
   "Oregon Coast":[-124.0,44.1,"Coast"],
   "Willamette Valley":[-122.85,44.35,"Willamette"],
-  "Gorge / Central / Eastern":[-119.6,44.75,"Gorge, Central & Eastern"],
+  "Gorge / Central / Eastern":[-119.6,44.75,"Gorge, Central & East"],
   "Southern Oregon":[-120.4,42.75,"Southern Oregon"],
-  "Portland Metro":[-122.6,45.36,"Portland"],
+  "Portland Metro":[-122.62,45.33,"Portland"],
   "Vancouver, WA Area":[-122.45,46.2,"Vancouver WA"]};
  var order=["Oregon Coast","Southern Oregon","Gorge / Central / Eastern","Willamette Valley","Portland Metro","Vancouver, WA Area"];
  var vb=P(E,Sx);
@@ -139,7 +140,7 @@
  svg+='<path d="'+poly(OR)+'" fill="none" stroke="#5c6670" stroke-width="1.5" pointer-events="none"/>';
  svg+='<path d="'+poly(WA)+'" fill="none" stroke="#5c6670" stroke-width="1" stroke-dasharray="3 2" pointer-events="none"/>';
  order.forEach(function(id){var l=labels[id],p=P(l[0],l[1]);
-  svg+='<text text-anchor="middle" x="'+p[0]+'" y="'+p[1]+'">'+esc(l[2])+'</text><text class="n" data-n="'+esc(id)+'" text-anchor="middle" x="'+p[0]+'" y="'+(+p[1]+14)+'"></text>'});
+  svg+='<text text-anchor="middle" x="'+p[0]+'" y="'+p[1]+'">'+esc(l[2])+'</text><text class="n" data-n="'+esc(id)+'" text-anchor="middle" x="'+p[0]+'" y="'+(+p[1]+17)+'"></text>'});
  svg+='</svg>';
  svgBox.innerHTML=svg;
  var groups=[].slice.call(svgBox.querySelectorAll('.rg'));
