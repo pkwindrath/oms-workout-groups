@@ -176,7 +176,7 @@ def main():
             continue
         locs.sort(key=lambda l: miles(PORTLAND, (l["lat"], l["lng"])))
         c["region"] = region_for(locs[0])
-        c["locations"] = [{k: l[k] for k in ("pool", "address", "city", "state", "zip")} for l in locs]
+        c["locations"] = [{k: l[k] for k in ("pool", "address", "city", "state", "zip", "lat", "lng")} for l in locs]
         clubs.append(c)
 
     clubs.sort(key=lambda c: c["name"].lower())
