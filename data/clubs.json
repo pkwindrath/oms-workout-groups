@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:09:35Z",
+ "updated": "2026-12-04T19:05:15Z",
  "source": "https://www.usms.org/clubs?q=&c=&pt=&l=&r=250&placeText=&zipcode=&lat=45.496&long=-122.7998",
  "count": 28,
  "clubs": [
@@ -13,7 +13,9 @@
      "address": "999 Willamette Street",
      "city": "Eugene",
      "state": "OR",
-     "zip": "97401"
+     "zip": "97401",
+     "lat": 44.04902209999999,
+     "lng": -123.092315
     }
    ],
    "practice": "Coach-led practices are offered Monday and Wednesday from 12-1 pm and Tuesday and Thursday from 5:45-6:45 am. Workouts are available on whiteboards at the club for Friday practices.\nThe DAC is a facility that requires a membership, however, day passes are available for $25 per visit.\nPractice Schedule all at the DAC (999 Willamette Street)\nMonday 12-1 pm\nTuesday 5:45-6:45 am\nWednesday 12-1 pm\nThursday 5:45-6:45 am",
@@ -37,7 +39,9 @@
      "address": "1997 Marine Drive",
      "city": "Astoria",
      "state": "OR",
-     "zip": "97103"
+     "zip": "97103",
+     "lat": 46.1890941,
+     "lng": -123.8207908
     }
    ],
    "practice": "\"Pop-up\" workouts from time to time during the week and most Saturdays.",
@@ -61,14 +65,18 @@
      "address": "4318 Lone Oak Road Southeast",
      "city": "Salem",
      "state": "OR",
-     "zip": "97302"
+     "zip": "97302",
+     "lat": 44.8926203,
+     "lng": -123.0470293
     },
     {
      "pool": "Dallas Aquatic Center",
      "address": "1005 Southeast Lacreole Drive",
      "city": "Dallas",
      "state": "OR",
-     "zip": "97338"
+     "zip": "97338",
+     "lat": 44.9190718,
+     "lng": -123.3007846
     }
    ],
    "practice": "Practices will run out of both Salem Tennis and Swim Club and the Dallas Aquatic Center. Regular practice times are Monday/Wednesday/Friday from 5:30am-7:00am. Majority of practices will have at least one coach on deck providing workout instructions. Written workout will be provided in the absence of a coach, or by request from currently registered members of the team.",
@@ -92,7 +100,9 @@
      "address": "800 Northeast 6th Street",
      "city": "Bend",
      "state": "OR",
-     "zip": "97701"
+     "zip": "97701",
+     "lat": 44.05766209999999,
+     "lng": -121.2970221
     }
    ],
    "practice": "Juniper Swim & Fitness Center (Bend):\nMTWThF: 5:35-6:50am\nTTh: 9:15-10:30am during school year\nMWF: 11:45am-1:00pm\nTTh: 11:45am-1:00pm during summer\nSat/Sun: 9:00-10:30 am",
@@ -116,7 +126,9 @@
      "address": "11324 Northeast 51st Circle",
      "city": "Vancouver",
      "state": "WA",
-     "zip": "98682"
+     "zip": "98682",
+     "lat": 45.6616975,
+     "lng": -122.5570927
     }
    ],
    "practice": "Monday/Wednesday/Friday 12-1pm\nTuesday/Wednesday/Thursday 7:45-8:45pm\nSaturday 8-9am",
@@ -140,7 +152,9 @@
      "address": "1601 May Street",
      "city": "Hood River",
      "state": "OR",
-     "zip": "97031"
+     "zip": "97031",
+     "lat": 45.7037206,
+     "lng": -121.5290476
     }
    ],
    "practice": "Monday - Friday 6:00 - 7:30 AM",
@@ -164,7 +178,9 @@
      "address": "1940 Northwest Highland",
      "city": "Corvallis",
      "state": "OR",
-     "zip": "97330"
+     "zip": "97330",
+     "lat": 44.5880854,
+     "lng": -123.2631963
     }
    ],
    "practice": "Contact Coach Rick Guenther for current workout options.",
@@ -188,7 +204,9 @@
      "address": "2950 Northwest 38th Avenue",
      "city": "Camas",
      "state": "WA",
-     "zip": "98607"
+     "zip": "98607",
+     "lat": 45.6060857,
+     "lng": -122.4406547
     }
    ],
    "practice": "GACC Masters have 5-6 one-hour long practices per week in the pool and have access to all the amenities of our gym, including our personal training group fitness class. Our practices are dynamic and follow a non-traditional training cycle that allows each individual to gain benefits from training even if they are unable to practice each day, unlike a traditional training cycle.",
@@ -212,7 +230,9 @@
      "address": "401 Palmer Street",
      "city": "LaGrande",
      "state": "OR",
-     "zip": "97850"
+     "zip": "97850",
+     "lat": 45.3349005,
+     "lng": -118.104385
     }
    ],
    "practice": "La Grande Masters will practice three days a week - Monday, Wednesday, and Friday - from 5:30-6:30am at the Veteran's Memorial Pool.",
@@ -236,14 +256,18 @@
      "address": "615 South Palatine Hill Road",
      "city": "Portland",
      "state": "OR",
-     "zip": "97219"
+     "zip": "97219",
+     "lat": 45.4496276,
+     "lng": -122.6713523
     },
     {
      "pool": "Lake Oswego District Pool",
      "address": "2455 Country Club Road",
      "city": "Lake Oswego",
      "state": "OR",
-     "zip": "97034"
+     "zip": "97034",
+     "lat": 45.4259691,
+     "lng": -122.7006082
     }
    ],
    "practice": "MWF (vary so please email) 5:30-7:00am. This can change due to other pool activities so please contact ahead of time for confirmation if new.",
@@ -267,7 +291,9 @@
      "address": "600 Southwest 116th Avenue",
      "city": "Beaverton",
      "state": "OR",
-     "zip": "97225"
+     "zip": "97225",
+     "lat": 45.5156219,
+     "lng": -122.7945607
     }
    ],
    "practice": "Head Masters Swim Coach (Cameron Wynhof) who is L1 USAT Triathlon Certified Coach, WOWSA Level 1 Cert, USMS Level 1 Cert will be conducting practices. Practice schedule will be Mon-Thurs 530am-630 and Mon, Wed, Fri from 12pm-1pm.",
@@ -293,7 +319,9 @@
      "address": "2150 Northeast Oar Place",
      "city": "Lincoln City",
      "state": "OR",
-     "zip": "97367"
+     "zip": "97367",
+     "lat": 44.9803138,
+     "lng": -124.0079953
     }
    ],
    "practice": "Tuesday/Thursday 7-8AM, subject to change",
@@ -317,7 +345,9 @@
      "address": "6651 Southwest Capitol Highway",
      "city": "Portland",
      "state": "OR",
-     "zip": "97219"
+     "zip": "97219",
+     "lat": 45.4769714,
+     "lng": -122.7045785
     }
    ],
    "practice": "T/Th, 12:15-1:15 pm",
@@ -339,7 +369,9 @@
      "address": "7300 Southeast Harmony Road",
      "city": "Portland",
      "state": "OR",
-     "zip": "97222"
+     "zip": "97222",
+     "lat": 45.4311695,
+     "lng": -122.5822166
     }
    ],
    "practice": "Location: North Clackamas Aquatic Park\nTime: M-W-F, 5:00am-6:00am",
@@ -363,14 +395,18 @@
      "address": "13121 Southeast McLoughlin Boulevard",
      "city": "Oak Grove",
      "state": "OR",
-     "zip": "97222"
+     "zip": "97222",
+     "lat": 45.4287094,
+     "lng": -122.6357293
     },
     {
      "pool": "Oregon City Municipal Swimming Pool",
      "address": "1211 Jackson Street",
      "city": "Oregon City",
      "state": "OR",
-     "zip": "97045"
+     "zip": "97045",
+     "lat": 45.35786479999999,
+     "lng": -122.5963482
     }
    ],
    "practice": "Monday Wednesday Friday 5-6 AM Oregon City Swimming Pool\nTuesday and Thursday 5-6 AM Milwaukie Elk's Swimming Pool\nSaturday 6:30-8:00 AM Milwaukie Elk's Swimming Pool",
@@ -396,7 +432,9 @@
      "address": "26000 Southeast Stark Street",
      "city": "Portland",
      "state": "OR",
-     "zip": "97030"
+     "zip": "97030",
+     "lat": 45.5182908,
+     "lng": -122.3914358
     }
    ],
    "practice": "See website for practice details.",
@@ -422,14 +460,18 @@
      "address": "77 Northeast Knott Street",
      "city": "Portland",
      "state": "OR",
-     "zip": "97212"
+     "zip": "97212",
+     "lat": 45.5420945,
+     "lng": -122.6649837
     },
     {
      "pool": "Parkrose High School",
      "address": "12003 Northeast Shaver Street",
      "city": "Portland",
      "state": "OR",
-     "zip": "97220"
+     "zip": "97220",
+     "lat": 45.5524943,
+     "lng": -122.5396143
     }
    ],
    "practice": "Where:\nMatt Dishman Community Center 77 NE Knott St, Portland, OR 97212\nParkrose High School 12003 NE Shaver St, Portland, OR 97220\nWhen:\nTuesdays, Thursdays 7:30-8:45 PM, Sundays 8:00-9:30 AM at Dishman\nMondays, Wednesday 6:00-7:15 AM at Parkrose\nCheck our website for me most up-to-date schedule! https://www.swimpac.org/page/join-us/masters-program",
@@ -453,7 +495,9 @@
      "address": "6651 Southwest Capitol Highway",
      "city": "Portland",
      "state": "OR",
-     "zip": "97219"
+     "zip": "97219",
+     "lat": 45.4769714,
+     "lng": -122.7045785
     }
    ],
    "practice": "Please see our website (https://www.portlandtimberfish.org) for the current schedule and what to expect at practice.",
@@ -477,7 +521,9 @@
      "address": "1075 Homes Avenue",
      "city": "Ashland",
      "state": "OR",
-     "zip": "97520"
+     "zip": "97520",
+     "lat": 42.1875976,
+     "lng": -122.688135
     }
    ],
    "practice": "We swim at Daniel Meyer Pool (outdoors) in Hunter Park, in Ashland, Monday - Friday 5:45-6:45 AM, Sunday 7:45-8:45 AM. Tuesday and Thursday have extended hours until 8:00 AM. We arrive 15 minutes early to uncover the pool and put the lane lines in. Enter the pool from the gate on the parking lot side; the pool is not open to the general public when we swim. We take turns coaching ourselves from the deck on a rotating basis.",
@@ -499,7 +545,9 @@
      "address": "1865 Bill Frey Drive",
      "city": "Salem",
      "state": "OR",
-     "zip": "97301"
+     "zip": "97301",
+     "lat": 44.9762084,
+     "lng": -123.009014
     }
    ],
    "practice": "5:30 am--7 am M,W,F",
@@ -521,7 +569,9 @@
      "address": "727 Cardley Avenue",
      "city": "Medford",
      "state": "OR",
-     "zip": "97504"
+     "zip": "97504",
+     "lat": 42.3363856,
+     "lng": -122.8684378
     }
    ],
    "practice": "6:00am to 7:15am Monday through Friday and 8:00am to 9:30am on Sunday",
@@ -547,7 +597,9 @@
      "address": "5116 Nyberg Road",
      "city": "Tualatin",
      "state": "OR",
-     "zip": "97062"
+     "zip": "97062",
+     "lat": 45.3827135,
+     "lng": -122.7454636
     }
    ],
    "practice": "Mon/Wed/Fri 5:45-6:45 am Sat 6:45-7:45 am",
@@ -569,7 +621,9 @@
      "address": "3148 Southeast Everglade Street",
      "city": "Corvallis",
      "state": "OR",
-     "zip": "97333"
+     "zip": "97333",
+     "lat": 44.5338644,
+     "lng": -123.2545701
     }
    ],
    "practice": "TBD open water venues",
@@ -593,42 +647,54 @@
      "address": "2443 Willakenzie Road",
      "city": "Eugene",
      "state": "OR",
-     "zip": "97401"
+     "zip": "97401",
+     "lat": 44.081367,
+     "lng": -123.0742064
     },
     {
      "pool": "Echo Hollow Pool",
      "address": "1655 Echo Hollow Road",
      "city": "Eugene",
      "state": "OR",
-     "zip": "97402"
+     "zip": "97402",
+     "lat": 44.0796438,
+     "lng": -123.1669246
     },
     {
      "pool": "Willamalane Park Swim Center",
      "address": "1276 G Street",
      "city": "Springfield",
      "state": "OR",
-     "zip": "97477"
+     "zip": "97477",
+     "lat": 44.0528279,
+     "lng": -123.0072039
     },
     {
      "pool": "University Of Oregon Rec Center",
      "address": "1320 East 15th Avenue",
      "city": "Eugene",
      "state": "OR",
-     "zip": "97403"
+     "zip": "97403",
+     "lat": 44.0425641,
+     "lng": -123.0734222
     },
     {
      "pool": "Eugene YMCA",
      "address": "2055 Patterson Street",
      "city": "Eugene",
      "state": "OR",
-     "zip": "97405"
+     "zip": "97405",
+     "lat": 44.0371554,
+     "lng": -123.0832101
     },
     {
      "pool": "Amazon Pool",
      "address": "2600 Hilyard Street",
      "city": "Eugene",
      "state": "OR",
-     "zip": "97405"
+     "zip": "97405",
+     "lat": 44.0292334,
+     "lng": -123.0821117
     }
    ],
    "practice": "Link to our schedule which is updated regularly and includes any special dates and pool closures.\nhttps://www.teameugene.org/page/groups/masters-schedule\nCurrent Practice Locations:\nSheldon Pool\nAmazon Pool\nWillamalane Pool\nUniversity of Oregon Rec Center\nEcho Hollow Pool\nEugene YMCA",
@@ -652,7 +718,9 @@
      "address": "602 West 2nd Street",
      "city": "The Dalles",
      "state": "OR",
-     "zip": "97058"
+     "zip": "97058",
+     "lat": 45.6051392,
+     "lng": -121.1914901
     }
    ],
    "practice": "June-August 0630-0830 North Wasco Co Parks and Rec; winter hours at The Dalles Athletic Club TBD",
@@ -678,7 +746,9 @@
      "address": "15707 Southwest Walker Road",
      "city": "Beaverton",
      "state": "OR",
-     "zip": "97006"
+     "zip": "97006",
+     "lat": 45.5230205,
+     "lng": -122.8378001
     }
    ],
    "practice": "M-F: 5:00-6:15am; 12-1:15pm\nSat: 6:00-7:00am",
@@ -702,7 +772,9 @@
      "address": "1151 Northwest Stewart Parkway",
      "city": "Roseburg",
      "state": "OR",
-     "zip": "97471"
+     "zip": "97471",
+     "lat": 43.2209418,
+     "lng": -123.3749727
     }
    ],
    "practice": "We expect to practice 3-4 days a week from 6:00-7:30 am on Tues, Thursday, 6:30-7:30 P.M. on Monday night, and a morning practice every other Saturday or thereabouts, at the YMCA of Douglas County, OR pool. It is an indoor, six lane, 25 yard competition pool, 3 1/2 ft at one end, 7 feet at the other, with blocks.",
@@ -726,14 +798,18 @@
      "address": "6820 Southwest 45th Avenue",
      "city": "Portland",
      "state": "OR",
-     "zip": "97219"
+     "zip": "97219",
+     "lat": 45.4758309,
+     "lng": -122.7220406
     },
     {
      "pool": "Broughton Beach",
      "address": "4141 Northeast Marine Drive",
      "city": "Portland",
      "state": "OR",
-     "zip": "97211"
+     "zip": "97211",
+     "lat": 45.60062509999999,
+     "lng": -122.6214968
     }
    ],
    "practice": "Pool practices intend to follow the USMS triathlon workouts provided for that week. Open water practices always use the buddy system, a high visibility swim buoy, and responsible swim protocols. Open water practice locations include Broughton Beach (Columbia River), Sellwood Riverfront Park (Willamette River), and Hagg Lake (Washington County). We are in the open water 12 months of the year, usually in skins (no wetsuits).",
